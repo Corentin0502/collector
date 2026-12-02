@@ -1,0 +1,26 @@
+# Secrets et configuration locale
+.env
+*.env
+*.pem
+*.key
+kubeconfig*
+
+# Java / Maven
+target/
+*.class
+*.jar
+!.mvn/wrapper/*.jar
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# IDE et système
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs
+*.log
