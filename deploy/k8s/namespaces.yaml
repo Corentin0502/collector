@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: collector-app
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: collector-auth
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: collector-messaging
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: collector-cicd
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: collector-observability
